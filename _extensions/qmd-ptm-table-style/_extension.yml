@@ -1,0 +1,7 @@
+title: Table Style for typst
+author: Pedro L. Luque
+version: 1.0.0
+quarto-required: ">=1.4.0"
+contributes:
+  filters:
+    - qmd-ptm-table-style.lua
