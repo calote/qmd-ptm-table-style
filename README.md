@@ -5,7 +5,7 @@ A Quarto extension for creating
 ## Installation
 
 ```bash
-quarto add qmd-ptm-table-style
+quarto add calote/qmd-ptm-table-style
 ```
 
 Or copy the `_extensions/qmd-ptm-table-style/` folder into your project.
