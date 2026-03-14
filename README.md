@@ -48,7 +48,7 @@ renderizan con normalidad ignorando las clases y atributos.
 
 ## Activar el filtro {#sec-table-style-activar}
 
-El filtro está disponible como extensión local en `_extensions/table-style/`.
+El filtro está disponible como extensión local en `_extensions/qmd-ptm-table-style/`.
 Actívalo en el YAML del documento:
 
 ```yaml
